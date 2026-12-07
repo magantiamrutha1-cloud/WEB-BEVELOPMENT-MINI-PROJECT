@@ -1,0 +1,6 @@
+NAME: Maganti Amrutha Hasini 
+ROLL NUMBER: 26001598 
+BRANCH: B.tech
+AIML SECTION: AIML-1 
+TITLE: WEB DEVELOPMENT MINI PROJECT
+PROJRCT: Restaurant Website Interface
